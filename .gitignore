@@ -1,0 +1,23 @@
+# Gradle & Build
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+
+# Local & IDE
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Signing, Logs & Captures
+*.jks
+*.keystore
+*.log
+captures/
+
+# Native Stockfish binary (~96 MiB, diunduh/dipasang secara lokal)
+app/src/main/jniLibs/arm64-v8a/libstockfish.so

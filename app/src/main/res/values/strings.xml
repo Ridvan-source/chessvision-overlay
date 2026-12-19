@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChessVision Overlay</string>
+    <string name="notification_channel_name">Analisis Papan Chess.com</string>
+    <string name="notification_channel_desc">Menjalankan MediaProjection dan Stockfish di latar belakang</string>
+</resources>
